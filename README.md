@@ -33,8 +33,3 @@ The system is built using a `Node` based architecture. Each node contains the em
 
 ### Prerequisites
 You will need a C++ compiler installed on your system (such as GCC, Clang, or MSVC).
-
-### Installation & Execution
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/yourusername/employee-linked-list.git](https://github.com/yourusername/employee-linked-list.git)
